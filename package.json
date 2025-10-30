@@ -1,5 +1,5 @@
 {
-  "name": "ai-humanizer-mcp-server",
+  "name": "@iflow-mcp/ai-humanizer-mcp-server",
   "version": "1.0.7",
   "main": "index.js",
   "keywords": [],
